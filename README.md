@@ -1,5 +1,7 @@
 # inei. camera and photo editor support
 
+<img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/inei.webp" width="72" height="72" alt="">
+
 Support and privacy for inei., an iPhone and iPad camera and photo editor with reversible edits.
 
 [Support and privacy](SUPPORT.md) · [App Store](https://apps.apple.com/app/id6837803235)
