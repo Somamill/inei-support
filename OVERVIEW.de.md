@@ -4,4 +4,4 @@
 
 Support für inei., die Kamera und Fotobearbeitung für iPhone und iPad. Bearbeitungen lassen sich rückgängig machen und das Original bleibt erhalten.
 
-[Ausführliche Hinweise auf Englisch](README.md) · [Kontakt](mailto:max@miller-max.com)
+[Hilfe (Englisch)](SUPPORT.md#support) · [Datenschutzerklärung (Englisch)](SUPPORT.md#privacy-policy) · [Kontakt](mailto:max@miller-max.com)
